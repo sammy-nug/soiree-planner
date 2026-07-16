@@ -1,0 +1,6 @@
+{
+  "name": "Soirée Planner",
+  "description": "A beautiful, twilight-themed planner for a three-night summer soirée. Features guest lists, signature drinks with Gemini recommendations, and a golden hour countdown.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
